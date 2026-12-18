@@ -1,0 +1,28 @@
+{
+  "name": "iamtashanto/toastory-laravel",
+  "description": "Toastory notifications, dialogs, sheets and loading overlays for Laravel Blade.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://toastory.tashanto.com",
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^12.0 || ^13.0",
+    "illuminate/session": "^12.0 || ^13.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^10.0 || ^11.0",
+    "phpunit/phpunit": "^11.5 || ^12.0"
+  },
+  "autoload": {
+    "psr-4": { "TAShanto\\Toastory\\": "src/" }
+  },
+  "autoload-dev": {
+    "psr-4": { "TAShanto\\Toastory\\Tests\\": "tests/" }
+  },
+  "extra": {
+    "laravel": {
+      "providers": ["TAShanto\\Toastory\\ToastoryServiceProvider"]
+    }
+  },
+  "scripts": { "test": "phpunit --bootstrap vendor/autoload.php tests" }
+}
